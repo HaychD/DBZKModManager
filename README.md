@@ -1,6 +1,6 @@
-DBZKModManager is a tool to help manage your mods for Dragon Ball Z Kakarot, making things easier to keep up with. (If any questions etc comment below, PM, or add me on discord: HD#6722)
+DBZKModManager is a tool to help manage your mods for Dragon Ball Z Kakarot, making things easier to keep up with.
 
-This tool was created with inspiration by PurpleHeart with their original  creation, but of course using my own knowledge/set of skills with programming and didn't simply just copy everything straight from PurpleHeart.
+This tool was created with inspiration by PurpleHeart with their original creation.
 
 I did somethings different than what PurpleHeart did in my version such as different options to do, backing up imported mods in case they're deleted, somewhat different design (using multiple different frameworks), animations/other effects and so on (you'll be able to see if you load them both to compare).
 
